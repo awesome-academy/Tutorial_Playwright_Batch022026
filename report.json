@@ -1,0 +1,437 @@
+{
+  "config": {
+    "configFile": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/playwright.config.ts",
+    "rootDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/tests",
+    "forbidOnly": false,
+    "fullyParallel": true,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {
+      "actualWorkers": 4
+    },
+    "preserveOutput": "always",
+    "projects": [
+      {
+        "outputDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "setup",
+        "name": "setup",
+        "testDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/stage_login/login.setup.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "chromium",
+        "name": "chromium",
+        "testDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/tests",
+        "testIgnore": [
+          "**/stage_login/**"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "firefox",
+        "name": "firefox",
+        "testDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/tests",
+        "testIgnore": [
+          "**/stage_login/**"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "webkit",
+        "name": "webkit",
+        "testDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/tests",
+        "testIgnore": [
+          "**/stage_login/**"
+        ],
+        "testMatch": [
+          "**/*.@(spec|test).?(c|m)[jt]s?(x)"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "stage-login",
+        "name": "stage-login",
+        "testDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/stage_login/dashboard.spec.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "fixtures-setup",
+        "name": "fixtures-setup",
+        "testDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/fixtures/auth.setup.ts"
+        ],
+        "timeout": 60000
+      },
+      {
+        "outputDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results",
+        "repeatEach": 1,
+        "retries": 0,
+        "metadata": {
+          "actualWorkers": 4
+        },
+        "id": "fixtures-tests",
+        "name": "fixtures-tests",
+        "testDir": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "**/fixtures/saucedemo.spec.ts"
+        ],
+        "timeout": 60000
+      }
+    ],
+    "quiet": false,
+    "reporter": [
+      [
+        "html",
+        {
+          "outputFolder": "playwright-report",
+          "open": "never"
+        }
+      ],
+      [
+        "json",
+        {
+          "outputFile": "report.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "runAgents": "none",
+    "shard": null,
+    "tags": [],
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.58.2",
+    "workers": 6,
+    "webServer": null
+  },
+  "suites": [
+    {
+      "title": "fixtures/auth.setup.ts",
+      "file": "fixtures/auth.setup.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [
+        {
+          "title": "authenticate - save storageState",
+          "ok": true,
+          "tags": [],
+          "tests": [
+            {
+              "timeout": 60000,
+              "annotations": [],
+              "expectedStatus": "passed",
+              "projectId": "fixtures-setup",
+              "projectName": "fixtures-setup",
+              "results": [
+                {
+                  "workerIndex": 0,
+                  "parallelIndex": 0,
+                  "status": "passed",
+                  "duration": 2953,
+                  "errors": [],
+                  "stdout": [
+                    {
+                      "text": "🌐 Navigated to saucedemo.com\n"
+                    },
+                    {
+                      "text": "✅ Login successful\n"
+                    },
+                    {
+                      "text": "💾 Auth state saved to: playwright/.auth/auth.json\n"
+                    }
+                  ],
+                  "stderr": [],
+                  "retry": 0,
+                  "startTime": "2026-03-16T03:17:24.461Z",
+                  "annotations": [],
+                  "attachments": [
+                    {
+                      "name": "trace",
+                      "contentType": "application/zip",
+                      "path": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results/fixtures-auth.setup.ts-authenticate---save-storageState-fixtures-setup/trace.zip"
+                    }
+                  ]
+                }
+              ],
+              "status": "expected"
+            }
+          ],
+          "id": "6db7255f214771fc958b-dccc9c37d725dff7ca2a",
+          "file": "fixtures/auth.setup.ts",
+          "line": 12,
+          "column": 6
+        }
+      ]
+    },
+    {
+      "title": "fixtures/saucedemo.spec.ts",
+      "file": "fixtures/saucedemo.spec.ts",
+      "column": 0,
+      "line": 0,
+      "specs": [],
+      "suites": [
+        {
+          "title": "Saucedemo - Fixtures reuse loggedInPage",
+          "file": "fixtures/saucedemo.spec.ts",
+          "line": 8,
+          "column": 6,
+          "specs": [
+            {
+              "title": "TC01 - Role Owner: Add product to cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fixtures-tests",
+                  "projectName": "fixtures-tests",
+                  "results": [
+                    {
+                      "workerIndex": 1,
+                      "parallelIndex": 0,
+                      "status": "passed",
+                      "duration": 2878,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✅ TC01 - Inventory page loaded (logged in via storageState)\n"
+                        },
+                        {
+                          "text": "✅ TC01 - Product added to cart successfully (Role Owner)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-16T03:17:40.831Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results/fixtures-saucedemo-Saucede-2c22e-e-Owner-Add-product-to-cart-fixtures-tests/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fefd6a34982309d341bb-5fd21219b727466bb77e",
+              "file": "fixtures/saucedemo.spec.ts",
+              "line": 13,
+              "column": 7
+            },
+            {
+              "title": "TC02 - Role Manager: Add multiple products and verify cart",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fixtures-tests",
+                  "projectName": "fixtures-tests",
+                  "results": [
+                    {
+                      "workerIndex": 2,
+                      "parallelIndex": 1,
+                      "status": "passed",
+                      "duration": 2142,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✅ TC02 - Inventory page loaded (logged in via storageState)\n"
+                        },
+                        {
+                          "text": "✅ TC02 - Cart verified with 2 items (Role Manager)\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-16T03:17:45.327Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results/fixtures-saucedemo-Saucede-1336f-le-products-and-verify-cart-fixtures-tests/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fefd6a34982309d341bb-ea5cfeec339a746ac2d9",
+              "file": "fixtures/saucedemo.spec.ts",
+              "line": 29,
+              "column": 7
+            },
+            {
+              "title": "TC03 - Search User: Filter products by name A to Z",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fixtures-tests",
+                  "projectName": "fixtures-tests",
+                  "results": [
+                    {
+                      "workerIndex": 3,
+                      "parallelIndex": 2,
+                      "status": "passed",
+                      "duration": 2900,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✅ TC03 - Inventory page loaded (logged in via storageState)\n"
+                        },
+                        {
+                          "text": "✅ TC03 - Products sorted A to Z: [\n  \u001b[32m'Sauce Labs Backpack'\u001b[39m,\n  \u001b[32m'Sauce Labs Bike Light'\u001b[39m,\n  \u001b[32m'Sauce Labs Bolt T-Shirt'\u001b[39m,\n  \u001b[32m'Sauce Labs Fleece Jacket'\u001b[39m,\n  \u001b[32m'Sauce Labs Onesie'\u001b[39m,\n  \u001b[32m'Test.allTheThings() T-Shirt (Red)'\u001b[39m\n]\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-16T03:17:40.834Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results/fixtures-saucedemo-Saucede-5acb4-ter-products-by-name-A-to-Z-fixtures-tests/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fefd6a34982309d341bb-24dc91e355fc687714c2",
+              "file": "fixtures/saucedemo.spec.ts",
+              "line": 50,
+              "column": 7
+            },
+            {
+              "title": "TC04 - Search User: Filter products by price low to high",
+              "ok": true,
+              "tags": [],
+              "tests": [
+                {
+                  "timeout": 60000,
+                  "annotations": [],
+                  "expectedStatus": "passed",
+                  "projectId": "fixtures-tests",
+                  "projectName": "fixtures-tests",
+                  "results": [
+                    {
+                      "workerIndex": 4,
+                      "parallelIndex": 3,
+                      "status": "passed",
+                      "duration": 2023,
+                      "errors": [],
+                      "stdout": [
+                        {
+                          "text": "✅ TC04 - Products sorted by price low to high: [ \u001b[33m7.99\u001b[39m, \u001b[33m9.99\u001b[39m, \u001b[33m15.99\u001b[39m, \u001b[33m15.99\u001b[39m, \u001b[33m29.99\u001b[39m, \u001b[33m49.99\u001b[39m ]\n"
+                        }
+                      ],
+                      "stderr": [],
+                      "retry": 0,
+                      "startTime": "2026-03-16T03:17:47.508Z",
+                      "annotations": [],
+                      "attachments": [
+                        {
+                          "name": "trace",
+                          "contentType": "application/zip",
+                          "path": "/mnt/c/Users/nguyen.thi.van/typescript/Tutorial_Playwright_Batch022026/test-results/fixtures-saucedemo-Saucede-6e4dd-oducts-by-price-low-to-high-fixtures-tests/trace.zip"
+                        }
+                      ]
+                    }
+                  ],
+                  "status": "expected"
+                }
+              ],
+              "id": "fefd6a34982309d341bb-365844981025f5e948d0",
+              "file": "fixtures/saucedemo.spec.ts",
+              "line": 70,
+              "column": 7
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": [],
+  "stats": {
+    "startTime": "2026-03-16T03:17:10.002Z",
+    "duration": 40323.222,
+    "expected": 5,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}
